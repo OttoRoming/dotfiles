@@ -268,7 +268,15 @@ require('mason-lspconfig').setup({
 -- OmniSharp (C#) comes from the project's Nix dev shell, not Mason.
 -- lspconfig's default cmd uses `OmniSharp` from $PATH.
 if vim.fn.executable('OmniSharp') == 1 then
-    vim.lsp.config('omnisharp', {})
+    vim.lsp.config('omnisharp', {
+        settings = {
+            RoslynExtensionsOptions = {
+                EnableAnalyzersSupport = true,
+            },
+            Sdk = { IncludePrereleases = true },
+        },
+    })
+
     vim.lsp.enable('omnisharp')
 end
 
