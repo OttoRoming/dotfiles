@@ -8,6 +8,7 @@ type fnm &> /dev/null && eval "$(fnm env --shell bash)"
 
 export PATH="$HOME/go/bin:$PATH"
 export PATH="$HOME/.local/bin:$PATH"
+export PATH="$HOME/.local/opt/omnisharp:$PATH"
 
 [[ -z "$HOME/.cargo/env" ]] && . "$HOME/.cargo/env"
 export PATH="$HOME/.cargo/bin:$PATH"
