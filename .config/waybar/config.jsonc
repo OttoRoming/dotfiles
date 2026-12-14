@@ -2,7 +2,7 @@
   "layer": "top",
   "position": "top",
   "margin": "0",
-  "height": 38,
+  "height": 28,
   "reload_style_on_change": true,
   "modules-left": ["ext/workspaces"],
   "modules-center": ["custom/window"],
