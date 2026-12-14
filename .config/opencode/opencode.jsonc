@@ -45,10 +45,12 @@
   },
   "agents": {
     "explore": {
-      "model": "opencode-go/hy4-flash-free#high"
+      "mode": "subagent",
+      "model": "opencode-go/subq-savant-1.4-free#max"
     },
     "general": {
-      "model": "opencode-go/hy4-flash-free#high"
+      "mode": "subagent",
+      "model": "opencode-go/subq-savant-1.4-free#max"
     }
   }
 }
